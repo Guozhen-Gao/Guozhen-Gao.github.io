@@ -19,7 +19,7 @@
     <div class="nav-inner">
       <a class="brand" href="#top" aria-label="Go to the homepage"><span class="brand-mark"><span>G.</span></span><span class="brand-text">Guozhen Gao<span style="color:var(--soft)"> / research</span></span></a>
       <nav class="nav-scroll" aria-label="Primary navigation">
-        <a class="nav-link active" href="#top">Home</a><a class="nav-link" href="#news">News</a><a class="nav-link" href="#publications">Papers</a><a class="nav-link" href="#projects">Projects</a><a class="nav-link" href="#honors">Awards</a><a class="nav-link" href="#educations">Education</a><a class="nav-link" href="#experience">Experience</a><a class="nav-link" href="#academic-services">Service</a>
+        <a class="nav-link active" href="#top">Home</a><a class="nav-link" href="#news">News</a><a class="nav-link" href="#publications">Papers &amp; Patents</a><a class="nav-link" href="#projects">Projects</a><a class="nav-link" href="#honors">Awards</a><a class="nav-link" href="#educations">Education</a><a class="nav-link" href="#experience">Experience</a><a class="nav-link" href="#academic-services">Service</a>
       </nav>
     </div>
   </header>
@@ -61,9 +61,11 @@
       <section id="news" class="reveal">
         <div class="section-heading"><span class="section-icon">01</span><h2 class="section-title">Latest News</h2><span class="section-line"></span></div>
         <div class="timeline">
-          <div class="news-item fresh"><time datetime="2026-09" class="news-date">2026.09</time><div class="news-content">Joined the <strong>PCG Lab at Tsinghua University</strong> as a visiting student researcher, under the guidance of <strong>Dr. Junliang Xing</strong>.<span class="new-tag">NEW</span></div></div>
-          <div class="news-item fresh"><time datetime="2026-09" class="news-date">2026.09</time><div class="news-content">Submitted <strong>“Beyond OOD: Evaluating Large Foundation Models via Out-of-World Distribution”</strong> to <strong>ICLR</strong> as a co-author.<span class="new-tag">NEW</span></div></div>
-          <div class="news-item fresh"><time datetime="2026-08" class="news-date">2026.08</time><div class="news-content">Submitted <strong>“Motion-Aware Event-Based Object Detection”</strong> to <strong>AAAI</strong> as a co-author.<span class="new-tag">NEW</span></div></div>
+          <div class="news-item fresh"><time datetime="2026-12-16" class="news-date">2026.12.16</time><div class="news-content">Our paper <a href="#beyond-ood">Beyond OOD</a> was <strong>accepted at ICLR 2027</strong>.<span class="new-tag">NEW</span></div></div>
+          <div class="news-item fresh"><time datetime="2026-12-07" class="news-date">2026.12.07</time><div class="news-content">I led <strong>Highers</strong> to <strong>third place</strong> in Tsinghua University’s third supercomputing competition.<span class="new-tag">NEW</span></div></div>
+          <div class="news-item fresh"><time datetime="2026-12-01" class="news-date">2026.12.01</time><div class="news-content">Our Chinese invention patent application <a href="#patent-cn123199512a">CN123199512A</a> was published. I am the <strong>first-listed student inventor</strong>.<span class="new-tag">NEW</span></div></div>
+          <div class="news-item fresh"><time datetime="2026-11" class="news-date">2026.11</time><div class="news-content">I submitted <a href="#rgb">RGB Is Not Always What You Need</a> to <strong>CVPR 2027</strong> as a <strong>co-first author</strong>.<span class="new-tag">NEW</span></div></div>
+          <div class="news-item"><time datetime="2026-09" class="news-date">2026.09</time><div class="news-content">Joined the <strong>PCG Lab at Tsinghua University</strong> as a visiting student researcher, under the guidance of <strong>Dr. Junliang Xing</strong>.</div></div>
           <div class="news-item"><time datetime="2026-05" class="news-date">2026.05</time><div class="news-content">Won the <strong>National Second Prize</strong> in the <strong>2026 MCM</strong> (Problem B) with the “Archimedes Architecture” report, using NSGA-II and Monte Carlo simulations. <strong>(Leader)</strong></div></div>
           <div class="news-item"><time datetime="2026-05" class="news-date">2026.05</time><div class="news-content">Awarded <strong>International Second Prize</strong> at the <strong>ASC26 Student Supercomputer Challenge</strong>, optimizing UnifoLM-WMA-0 embodied world model inference on NVIDIA A800 GPUs.</div></div>
         </div>
@@ -79,14 +81,29 @@
       </section>
 
       <section id="publications" class="reveal">
-        <div class="section-heading"><span class="section-icon">02</span><h2 class="section-title">Research Papers</h2><span class="section-line"></span></div>
-        <article class="paper-card">
-          <div class="paper-art"><div class="art-label">EVENT · VISION</div><div class="art-main">Motion<br>Aware.</div><div class="art-foot">CONFERENCE MANUSCRIPT / 2026</div></div>
-          <div><div class="paper-meta"><span class="badge">AAAI · Submitted</span><span class="badge ghost">Aug 2026</span></div><h3 class="paper-title">Motion-Aware Event-Based Object Detection</h3><p class="paper-blurb">Co-author. A manuscript on event-based object detection submitted to AAAI in August 2026.</p><span class="submission-notice">Submission status — not an acceptance announcement.</span></div>
+        <div class="section-heading"><span class="section-icon">02</span><h2 class="section-title">Research Papers &amp; Patents</h2><span class="section-line"></span></div>
+        <article class="paper-card" id="beyond-ood">
+          <div class="paper-art ood" aria-hidden="true"><div class="art-label">FOUNDATION MODELS</div><div class="art-main">Beyond<br>OOD.</div><div class="art-foot">ICLR 2027</div></div>
+          <div>
+            <div class="paper-meta"><span class="badge teal">ICLR 2027 · Accepted</span><span class="badge ghost">Co-author</span></div>
+            <h3 class="paper-title">Beyond OOD: Evaluating Large Foundation Models via Out-of-World Distribution</h3>
+            <p class="paper-blurb">We use counter-world semantic interventions to test whether foundation models can transfer rules across distributions. OOWDAlign improves domain generalization by aligning model updates across domains.</p>
+          </div>
         </article>
-        <article class="paper-card">
-          <div class="paper-art ood"><div class="art-label">FOUNDATION · MODELS</div><div class="art-main">Beyond<br>OOD.</div><div class="art-foot">CONFERENCE MANUSCRIPT / 2026</div></div>
-          <div><div class="paper-meta"><span class="badge teal">ICLR · Submitted</span><span class="badge ghost">Sep 2026</span></div><h3 class="paper-title">Beyond OOD: Evaluating Large Foundation Models via Out-of-World Distribution</h3><p class="paper-blurb">Co-author. A manuscript on foundation-model evaluation beyond conventional out-of-distribution settings, submitted to ICLR in September 2026.</p><span class="submission-notice">Submission status — not an acceptance announcement.</span></div>
+        <article class="paper-card" id="rgb">
+          <div class="paper-art" aria-hidden="true"><div class="art-label">COMPUTER VISION</div><div class="art-main">RGB</div><div class="art-foot">CVPR 2027 SUBMISSION</div></div>
+          <div>
+            <div class="paper-meta"><span class="badge">CVPR 2027 · Submitted</span><time class="badge ghost" datetime="2026-11">Nov 2026</time><span class="badge ghost">Co-first author</span></div>
+            <h3 class="paper-title">RGB Is Not Always What You Need</h3>
+          </div>
+        </article>
+        <article class="paper-card" id="patent-cn123199512a">
+          <div class="paper-art ood" aria-hidden="true"><div class="art-label">NEUROMORPHIC</div><div class="art-main">Chip</div><div class="art-foot">PATENT APPLICATION</div></div>
+          <div>
+            <div class="paper-meta"><span class="badge">Chinese invention patent application</span><span class="badge ghost">First-listed student inventor</span></div>
+            <h3 class="paper-title" lang="zh-CN">基于脉冲域乘法与移位合并的类脑芯片指数计算方法</h3>
+            <p class="paper-blurb">Publication No. <strong>CN123199512A</strong> · Published <time datetime="2026-12-01">December 1, 2026</time></p>
+          </div>
         </article>
       </section>
 
@@ -111,6 +128,7 @@
       <section id="honors" class="reveal">
         <div class="section-heading"><span class="section-icon">04</span><h2 class="section-title">Honors &amp; Awards</h2><span class="section-line"></span></div>
         <div class="awards-grid">
+          <div class="award"><time class="award-year" datetime="2026-12-07">Dec 7, 2026</time><div class="award-name">Third Place · Tsinghua University’s Third Supercomputing Competition <span class="award-detail">· Team Leader, Highers</span></div></div>
           <div class="award"><span class="award-year">2024 – 2025</span><div class="award-name">“Good Reading” Tsinghua Fund Scholarship <span class="award-detail">· Highly selective</span></div></div>
           <div class="award"><span class="award-year">2024 – 2025</span><div class="award-name">BYD Corporate Scholarship <span class="award-detail">· Comprehensive achievement</span></div></div>
           <div class="award"><span class="award-year">2024 – 2025</span><div class="award-name">Campus Talent Scholarship</div></div>
@@ -143,14 +161,14 @@
     </main>
   </div>
 
-  <footer class="footer"><div class="footer-inner"><div><div class="footer-signature">Guozhen Gao <span style="color:var(--aqua)">✳</span></div><div class="footer-update">Last updated: <strong><time datetime="2026-10-10" id="last-updated">October 10, 2026</time></strong> · Built with curiosity.</div></div><a href="#top" class="back-top">Back to top ↑</a></div></footer>
+  <footer class="footer"><div class="footer-inner"><div><div class="footer-signature">Guozhen Gao <span style="color:var(--aqua)">✳</span></div><div class="footer-update">Last updated: <strong><time datetime="2026-12-19" id="last-updated">December 19, 2026</time></strong> · Built with curiosity.</div></div><a href="#top" class="back-top">Back to top ↑</a></div></footer>
 
   <script>
     (() => {
       'use strict';
       // Change this single value when you actually update the website content.
       // Do not use today's date: visiting the page is not an edit.
-      const LAST_UPDATED = '2026-10-10';
+      const LAST_UPDATED = '2026-12-19';
       const updated = document.getElementById('last-updated');
       updated.dateTime = LAST_UPDATED;
       updated.textContent = new Date(`${LAST_UPDATED}T12:00:00Z`).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
